@@ -1,6 +1,6 @@
 # Data Spaces taxonomy
 
-| Category | Concept | Description |
+| Category | Term | Description |
 | :--- | :--- | :--- |
 | **Core Role** | Participant | The umbrella term for any legal entity (organization or individual) that joins a DS under its governance rules and trust framework. |
 | **Core Role** | Provider | A participant that makes data or services (an "asset") available to others, typically via a software connector, attaching usage policies that enforce data sovereignty. |
