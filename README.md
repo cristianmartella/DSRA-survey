@@ -26,5 +26,5 @@ For inquiries refer to the email addresses reported below.
 | Antonella Longo | Supervisor | antonella.longo@unisalento.it |
 
 ## Contents
-* [SLR](docs/slr.md)
+* [Data space taxonomy](docs/ds_taxonomy.md)
 * [DSRA views](docs/dsra_views.md)
