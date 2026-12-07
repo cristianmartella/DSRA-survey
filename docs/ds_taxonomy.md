@@ -1,5 +1,7 @@
 # Data Spaces taxonomy
 
+An open problem highlighted by literature is the absence of a unified terminology for data spaces. To overcome this gap, a common vocabulary synthesized from literature is collected in the following table.
+
 | Category | Term | Description |
 | :--- | :--- | :--- |
 | **Core Role** | Participant | The umbrella term for any legal entity (organization or individual) that joins a DS under its governance rules and trust framework. |
