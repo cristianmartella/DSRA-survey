@@ -26,3 +26,5 @@ An open problem highlighted by literature is the absence of a unified terminolog
 | **Trust Framework** | Certified component | A component that has been certified by the governance authority of the DS; only certified components should be admitted to the ecosystem, making certification the gatekeeper of the trust framework. |
 | **Trust Framework** | Identity wallet | Verifiable credentials consist of tamper-evident, participant-presentable credentials (Gaia-X "identity wallet" direction) that carry claims about entity attributes and compliance, and can be verified against the trust anchor. |
 | **Trust Framework** | Distributed-ledger trust mechanisms | Blockchain-backed alternatives for anchoring identities, policies, or transaction records immutably on the ledger; treated as an implementation option for the trust layer rather than a mandatory block. |
+
+[Return to index](../README.md)
