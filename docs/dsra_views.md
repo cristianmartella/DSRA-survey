@@ -32,8 +32,7 @@ Core transactional capabilities reside within the Participant System, where a Pr
 
 For resource discovery and structural alignment, the Connector interfaces with the Catalog and Metadata System, which contains the Vocabulary, Catalog, and FederatedCatalog components. During these interactions, the Connector subscribes to the Vocabulary API while both publishing to and subscribing from the Catalog API. Finally, to guarantee traceability, the Connector publishes transaction records to the Clearing and Audit API exposed by the ClearingHouse inside the Audit and Clearing System.
 
-<img width="910" height="492" alt="unnamed" src="https://github.com/user-attachments/assets/9f817724-1489-418e-b3e6-e17672fd3983" />
-
+<img width="1207" height="645" alt="dsra_component_view" src="https://github.com/user-attachments/assets/e38b417d-e703-45b6-96ba-9d4bff58b6a1" />
 
 ## Deployment view
 
