@@ -22,7 +22,7 @@ Before finalizing the agreement, the Provider Connector extracts the Consumer's 
 
 Once the contract is formalized, the Consumer Connector sends a data request to the Provider Connector. The Provider Connector applies internal usage control mechanisms to enforce the agreed policy and executes the data transfer. Finally, the Consumer Connector reports a usage log event to the Clearing House, which supplies conformity evidence to the Trust Anchor to maintain ongoing compliance and system integrity.
 
-<img width="2048" height="1454" alt="unnamed" src="https://github.com/user-attachments/assets/a17986a1-52b0-4167-a0f0-7d97ff97e2f7" />
+<img width="1009" height="821" alt="dsra_behavioral_view" src="https://github.com/user-attachments/assets/b5b5fb3b-0cba-46e6-bf9b-4e74802d72e2" />
 
 
 ## Component view
